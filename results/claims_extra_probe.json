@@ -1,0 +1,43 @@
+{
+ "note": "Six extra claims written after the rules were fixed; rules were not changed afterwards.",
+ "correct": 2,
+ "total": 6,
+ "rows": [
+  {
+   "claim": "The respondent says the certificate was signed under pressure.",
+   "expected": "unsupported",
+   "decision": "needs review",
+   "reason": "Partial overlap (67%); a lawyer should read the passage."
+  },
+  {
+   "claim": "Horizon claims the invoice was settled in full.",
+   "expected": "supported",
+   "decision": "needs review",
+   "reason": "Partial overlap (40%); a lawyer should read the passage."
+  },
+  {
+   "claim": "According to the petitioner, INR 400,000 is still outstanding.",
+   "expected": "supported",
+   "decision": "needs review",
+   "reason": "Partial overlap (40%); a lawyer should read the passage."
+  },
+  {
+   "claim": "The petitioner says it received INR 480,000.",
+   "expected": "unsupported",
+   "decision": "unsupported",
+   "reason": "The claimed amount ['480000'] is not in the cited passage (it states ['80000'])."
+  },
+  {
+   "claim": "The respondent admits the certificate was demanded under pressure.",
+   "expected": "unsupported",
+   "decision": "supported",
+   "reason": "Amounts and dates match and 83% of the claim's words appear in the passage. This supports it as an assertion only."
+  },
+  {
+   "claim": "The petitioner disputes that the certificate was voluntary.",
+   "expected": "supported",
+   "decision": "supported",
+   "reason": "Amounts and dates match and 100% of the claim's words appear in the passage. This supports it as an assertion only."
+  }
+ ]
+}

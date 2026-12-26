@@ -1,0 +1,111 @@
+"""Question -> [(passage index at creation time, label, reason)]. Built once into relevance_pairs.jsonl."""
+SPECS = {
+# ---- training questions ----
+"T01": ("Must a plaintiff prove continuous readiness and willingness to get specific performance?", [
+ (1226,1,"States continuous readiness and willingness is a condition precedent to specific performance."),
+ (1214,1,"Quotes the statutory bar: plaintiff must aver and prove readiness and willingness."),
+ (1233,1,"Says filing within limitation does not excuse showing readiness and willingness."),
+ (1216,0,"Same contract-for-sale topic, but about rescission after a decree."),
+ (1428,0,"About converting a counter-claim into a plaint."),
+ (176,0,"About when a sale is complete for pre-emption.")]),
+"T02": ("Can a contract for sale be rescinded after a decree when the purchaser fails to pay the money in time?", [
+ (1216,1,"Sets out the provision allowing rescission on non-payment within the decreed period."),
+ (1215,1,"Says the vendor may apply in the same suit to have the contract rescinded."),
+ (1231,1,"Says the vendor may seek rescission or raise it against execution."),
+ (1226,0,"About proving readiness and willingness before a decree, not rescission."),
+ (2405,0,"Mentions purchaser and payment but concerns entrustment in criminal breach of trust."),
+ (183,0,"About the time a sale becomes complete.")]),
+"T03": ("When is a sale by registered instrument complete so that a right of pre-emption arises?", [
+ (176,1,"Discusses when a sale is complete for the right of pre-emption."),
+ (183,1,"Holds completion is determined by intention under the registration provision."),
+ (182,1,"Addresses whether the registration provision determines when the sale is complete."),
+ (1216,0,"About rescission of a contract for sale."),
+ (7689,0,"Dismissal of an unrelated appeal about a witness to a document."),
+ (2405,0,"Passing of property in goods, not pre-emption over immovable property.")]),
+"T04": ("Can delay by a government department in filing an appeal be condoned?", [
+ (2650,1,"Accepts the department's explanation and treats the delay as properly explained."),
+ (7646,0,"Concerns delay in a first information report, a misleading word match."),
+ (5623,0,"Refuses delay in a service claim before a tribunal, not a government appeal."),
+ (3157,0,"Exclusion of time in another court, not condonation of an appeal delay."),
+ (226,0,"Describes a State appeal but says nothing about delay.")]),
+"T05": ("Can a plaint be amended to claim damages after limitation has expired?", [
+ (6664,1,"Addresses the objection that amendment to claim damages is barred by limitation."),
+ (6665,1,"Explains the amendment adds no new cause of action."),
+ (1384,1,"Says a clarifying amendment is not defeated by limitation; an analogous limit on the rule."),
+ (3157,0,"Exclusion of time spent in another court."),
+ (2650,0,"Condonation of delay in an appeal, not amendment of pleadings."),
+ (5623,0,"Limitation in a service claim; no amendment.")]),
+"T06": ("Can time spent prosecuting a suit in a court without jurisdiction be excluded from limitation?", [
+ (3157,1,"Quotes the provision excluding time of bona fide proceedings in a court without jurisdiction."),
+ (3149,1,"Frames and discusses the claim to exclude the period of the earlier suit."),
+ (2122,0,"About late payment of court fee and restoration."),
+ (3195,0,"Argument about an executing court's jurisdiction, not exclusion of time."),
+ (6664,0,"About amendment of a plaint."),
+ (2650,0,"Condonation of delay is a different remedy.")]),
+"T07": ("What must a party plead to set aside a transaction for undue influence, fraud or coercion?", [
+ (7692,1,"Says full particulars must be pleaded; general allegations are insufficient."),
+ (7691,1,"Sets out when undue influence arises and the statutory test."),
+ (7690,0,"About rectification of an instrument, not pleading undue influence."),
+ (4827,0,"Fraud allegations in a criminal complaint about a bank loan."),
+ (726,0,"A guarantor's plea about the limit of liability.")]),
+"T08": ("Can a registered instrument be rectified when it does not express the parties' real intention because of mistake or fraud?", [
+ (7691,1,"States rectification applies where fraud or mutual mistake hides the real intention."),
+ (7690,1,"Explains when rectification does not arise because matters are unambiguous."),
+ (168,0,"About the operative date of a registered document."),
+ (165,0,"About when registration is complete."),
+ (7692,0,"About pleading particulars of undue influence, not rectification.")]),
+"T09": ("Can an arbitrator's award be challenged for an error apparent on its face?", [
+ (2100,1,"Says an award enforcing personal service discloses an error apparent on the face of the award."),
+ (3200,0,"Refuses to go behind an award decree in execution; different stage and issue."),
+ (3192,0,"Facts of a loan dispute sent to arbitration."),
+ (5535,0,"Criminal allegation about paying an awarded amount."),
+ (2248,0,"Sets aside a labour tribunal award without discussing this test.")]),
+"T10": ("What rate of pendente lite and future interest was found reasonable?", [
+ (3825,1,"Reduces exorbitant interest and directs nine per cent."),
+ (3192,0,"Records disputed contractual interest, not a finding on pendente lite interest."),
+ (7314,0,"Interest on a tax refund."),
+ (3194,0,"Objection to an award decree as a nullity."),
+ (7461,0,"Motor accident compensation payment direction.")]),
+"T11": ("Does ownership in goods pass to the buyer on delivery even when payment is deferred?", [
+ (2403,1,"Says property passes on delivery although payment is deferred."),
+ (2405,1,"Says property passes to the purchaser when the goods are delivered."),
+ (4145,0,"Deferred payment of tax, a misleading word match."),
+ (176,0,"Sale of immovable property and pre-emption."),
+ (1216,0,"Rescission for non-payment of immovable property.")]),
+"T12": ("Can the law require a person to do something that is impossible to perform?", [
+ (101,1,"States the maxim that law does not compel a man to do what cannot possibly be performed."),
+ (76,0,"Same judgment, but about strict and absolute liability for offences."),
+ (1325,0,"Disqualification for government contracts; performance is mentioned in another sense."),
+ (3753,0,"Restriction on freedom of trade, not impossibility."),
+ (1216,0,"Rescission of a contract for non-payment.")]),
+# ---- validation questions (families held out completely) ----
+"V01": ("When does the three year limitation period for a declaration suit begin to run?", [
+ (3790,1,"Three years from when the right to sue first arises."),
+ (3796,1,"Explains the word 'first' in the limitation article."),
+ (3792,1,"Says limitation runs from when the right to sue first accrued."),
+ (3806,0,"Discretion to refuse declaratory relief, not when time starts."),
+ (3803,0,"Effect of a void order."),
+ (3777,0,"Mentions limitation under the port statute generally, a six month rule.")]),
+"V02": ("Does an arbitration clause survive if the contract containing it never existed or was void from the start?", [
+ (7786,1,"Says an invalid agreement takes the arbitration clause with it."),
+ (7789,1,"A dispute whether there ever was a contract cannot be covered by its clause."),
+ (7787,1,"Says a void ab initio contention cannot go to arbitration under the clause."),
+ (7811,0,"Assignment of rights under a contract."),
+ (7801,0,"Definitions of forward and ready delivery contracts."),
+ (7833,0,"Meaning of a non-transferable delivery contract."),
+ (7819,0,"Payment against shipping documents.")]),
+"V03": ("Can a public offer be withdrawn because it has become economically impossible to perform?", [
+ (5672,1,"Rejects economic impossibility as a ground for withdrawal."),
+ (5670,1,"Says exceptions cannot destroy the general bar on withdrawal."),
+ (5677,1,"Says withdrawal only in stipulated circumstances."),
+ (5646,0,"Counsel's submission on announcement versus offer, not a ruling on impossibility."),
+ (5661,0,"Counsel's rejoinder about price and triggers."),
+ (5669,0,"History of a deleted competitive bid clause.")]),
+"V04": ("Is the value fixed in a marine insurance policy conclusive of the insurable value?", [
+ (2442,1,"Quotes that the policy value is conclusive absent fraud."),
+ (2443,1,"Concludes the value fixed by the policy is conclusive."),
+ (2440,0,"Describes the surveyor's inspection before the policy."),
+ (2441,0,"Introduces the sections and defines valued policy without deciding conclusiveness."),
+ (2450,0,"Delay in paying an assessed amount."),
+ (2449,0,"Commission's finding on concealment and premium.")]),
+}

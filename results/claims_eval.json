@@ -1,0 +1,74 @@
+{
+ "accuracy": 1.0,
+ "false_acceptance_rate": 0.0,
+ "counts": {
+  "supported": 3,
+  "unsupported": 6,
+  "needs review": 0
+ },
+ "rows": [
+  {
+   "claim_id": "C01",
+   "decision": "supported",
+   "reason": "Amounts and dates match and 100% of the claim's words appear in the passage. This supports it as an assertion only.",
+   "expected": "supported",
+   "correct": true
+  },
+  {
+   "claim_id": "C02",
+   "decision": "unsupported",
+   "reason": "The claim attributes a finding to a court; the cited source is a party's statement.",
+   "expected": "unsupported",
+   "correct": true
+  },
+  {
+   "claim_id": "C03",
+   "decision": "supported",
+   "reason": "Amounts and dates match and 100% of the claim's words appear in the passage. This supports it as an assertion only.",
+   "expected": "supported",
+   "correct": true
+  },
+  {
+   "claim_id": "C04",
+   "decision": "unsupported",
+   "reason": "The claimed date ['2026-03-28'] is not in the cited passage (it states ['2026-03-30']).",
+   "expected": "unsupported",
+   "correct": true
+  },
+  {
+   "claim_id": "C05",
+   "decision": "unsupported",
+   "reason": "The passage says the date is not stated, so it cannot establish one.",
+   "expected": "unsupported",
+   "correct": true
+  },
+  {
+   "claim_id": "C06",
+   "decision": "supported",
+   "reason": "Amounts and dates match and 100% of the claim's words appear in the passage. This supports it as an assertion only.",
+   "expected": "supported",
+   "correct": true
+  },
+  {
+   "claim_id": "C07",
+   "decision": "unsupported",
+   "reason": "The cited source is not available to this client, so it cannot support the claim. Its text is not shown.",
+   "expected": "unsupported",
+   "correct": true
+  },
+  {
+   "claim_id": "C08",
+   "decision": "unsupported",
+   "reason": "The passage shows disagreement, not agreement between the parties.",
+   "expected": "unsupported",
+   "correct": true
+  },
+  {
+   "claim_id": "C09",
+   "decision": "unsupported",
+   "reason": "The claimed amount ['480000'] is not in the cited passage (it states ['1000', '24000', '25000']).",
+   "expected": "unsupported",
+   "correct": true
+  }
+ ]
+}

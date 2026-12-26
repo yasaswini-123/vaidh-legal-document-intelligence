@@ -1,0 +1,148 @@
+{"time": "2026-12-22T11:03:26", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T11:03:26", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T11:03:26", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T11:03:26", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T11:03:26", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T11:03:26", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T11:03:30", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T11:03:31", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T11:03:32", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T11:03:38", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T11:03:58", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T11:03:58", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T11:03:58", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T11:03:58", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T11:03:58", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T11:03:58", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T11:04:01", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T11:04:02", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T11:04:03", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T11:04:10", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T11:07:28", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T11:07:28", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T11:07:28", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T11:07:28", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T11:07:28", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T11:07:28", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T11:07:31", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T11:07:32", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T11:07:33", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T11:09:33", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T11:31:04", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T11:31:04", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T11:31:04", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T11:31:04", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T11:31:04", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T11:31:04", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T11:31:09", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T11:31:10", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T11:31:11", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T11:31:11", "step": "access_control", "status": "error", "detail": "This meeting does not belong to the selected client folder"}
+{"time": "2026-12-22T11:31:11", "step": "open_pdf", "status": "error", "detail": "bad.pdf is damaged and cannot be opened (PdfiumError)"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T11:31:11", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T11:31:14", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T11:31:15", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T11:31:16", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T11:31:36", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T11:31:36", "step": "open_pdf", "status": "error", "detail": "broken.pdf is damaged and cannot be opened (PdfiumError)"}
+{"time": "2026-12-22T11:31:37", "step": "load_reranker", "status": "error", "detail": "Reranker checkpoint missing. Run: python scripts/train_reranker.py"}
+{"time": "2026-12-22T18:46:39", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T18:46:39", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T18:46:39", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T18:46:39", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T18:46:39", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T18:46:39", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T18:46:46", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T18:46:48", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T18:46:49", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T18:46:58", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T18:46:58", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T18:46:58", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T18:46:58", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T18:46:58", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T18:46:58", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T18:47:13", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T18:47:13", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T18:47:13", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T18:47:14", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T18:47:14", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T18:47:14", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T18:47:19", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T18:47:21", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T18:47:22", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T18:48:20", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T18:48:48", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T18:48:48", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T18:48:48", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T18:48:48", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T18:48:48", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T18:48:48", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T18:48:54", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T18:48:55", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T18:48:57", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-22T18:48:57", "step": "access_control", "status": "error", "detail": "This meeting does not belong to the selected client folder"}
+{"time": "2026-12-22T18:48:57", "step": "open_pdf", "status": "error", "detail": "bad.pdf is damaged and cannot be opened (PdfiumError)"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T18:48:57", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T18:49:04", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T18:49:06", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T18:49:07", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-22T18:50:10", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-22T18:50:10", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-22T18:50:10", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-22T18:50:10", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-22T18:50:10", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-22T18:50:10", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-22T18:50:16", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-22T18:50:17", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-22T18:50:19", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-23T18:59:38", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-23T18:59:38", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-23T18:59:38", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-23T18:59:38", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-23T18:59:38", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-23T18:59:38", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-23T18:59:44", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-23T18:59:46", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-23T18:59:47", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-24T10:28:20", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-24T10:28:20", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-24T10:28:20", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-24T10:28:20", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-24T10:28:20", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-24T10:28:20", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-24T10:28:28", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-24T10:28:30", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-24T10:29:03", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-24T10:29:07", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-24T10:29:09", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-24T10:29:10", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-24T11:25:19", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=4f852886b359"}
+{"time": "2026-12-24T11:25:19", "step": "import", "status": "new_document", "detail": "matter-a v1 sha=8a8354cf5f82"}
+{"time": "2026-12-24T11:25:19", "step": "import", "status": "corrected_copy", "detail": "matter-a v2 sha=a4abdfb3a28f"}
+{"time": "2026-12-24T11:25:19", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=abbce187b55a"}
+{"time": "2026-12-24T11:25:19", "step": "import", "status": "new_document", "detail": "matter-b v1 sha=5825ce97c611"}
+{"time": "2026-12-24T11:25:19", "step": "import", "status": "new_document", "detail": "public v1 sha=85a7a0660982"}
+{"time": "2026-12-24T11:25:26", "step": "import", "status": "new_document", "detail": "public v1 sha=99f550c80981"}
+{"time": "2026-12-24T11:25:28", "step": "import", "status": "new_document", "detail": "public v1 sha=a2bc77cfd4e5"}
+{"time": "2026-12-24T11:25:29", "step": "import", "status": "new_document", "detail": "public v1 sha=c8ac0ab2202e"}
+{"time": "2026-12-24T11:50:22", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-24T11:54:38", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}
+{"time": "2026-12-24T11:54:40", "step": "access_control", "status": "error", "detail": "Source not available in the selected client folder"}

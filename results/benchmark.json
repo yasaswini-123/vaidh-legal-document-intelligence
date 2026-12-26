@@ -1,0 +1,22 @@
+{
+ "rows": [
+  {
+   "version": "before: Python loop over passage dictionaries",
+   "mean_ms": 15.256,
+   "median_ms": 15.848,
+   "peak_rss_mib": 814.441,
+   "recall@5": 0.4,
+   "mrr@5": 0.27
+  },
+  {
+   "version": "after: precomputed sparse matrix",
+   "mean_ms": 0.897,
+   "median_ms": 0.898,
+   "peak_rss_mib": 765.27,
+   "recall@5": 0.4,
+   "mrr@5": 0.27
+  }
+ ],
+ "note": "Sparse (BM25) search, 10 public questions x 3 repeats, no result cache, 2 CPU cores, x86_64. Identical top-5 lists: True. Peak RSS is the whole Python process.",
+ "identical_top5": true
+}

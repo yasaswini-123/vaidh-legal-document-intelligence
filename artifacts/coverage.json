@@ -1,0 +1,8 @@
+{
+ "records": 244,
+ "words": 1000000,
+ "passages": 8269,
+ "sparse_indexed": 8269,
+ "dense_indexed": 8269,
+ "vocabulary": 22681
+}

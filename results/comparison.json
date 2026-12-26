@@ -1,0 +1,106 @@
+{
+ "matter-a-petition@v1": {
+  "document_id": "matter-a-petition",
+  "version_id": "v1",
+  "status": {
+   "value": "partially paid (asserted)",
+   "evidence": {
+    "document_id": "matter-a-petition",
+    "version_id": "v1",
+    "page": 1,
+    "offset_start": 336,
+    "offset_end": 388,
+    "quote": "The petitioner says it has received only INR 80,000."
+   }
+  },
+  "amount": {
+   "value": "INR 80,000",
+   "evidence": {
+    "document_id": "matter-a-petition",
+    "version_id": "v1",
+    "page": 1,
+    "offset_start": 336,
+    "offset_end": 388,
+    "quote": "The petitioner says it has received only INR 80,000."
+   }
+  },
+  "date": {
+   "value": null,
+   "evidence": null
+  }
+ },
+ "matter-a-response@v1": {
+  "document_id": "matter-a-response",
+  "version_id": "v1",
+  "status": {
+   "value": "fully paid (asserted)",
+   "evidence": {
+    "document_id": "matter-a-response",
+    "version_id": "v1",
+    "page": 1,
+    "offset_start": 257,
+    "offset_end": 307,
+    "quote": "The respondent says payment was completed in full."
+   }
+  },
+  "amount": {
+   "value": "INR 480,000",
+   "evidence": {
+    "document_id": "matter-a-response",
+    "version_id": "v1",
+    "page": 1,
+    "offset_start": 308,
+    "offset_end": 361,
+    "quote": "It states that INR 480,000 was paid on\n28 March 2026."
+   }
+  },
+  "date": {
+   "value": "2026-03-28",
+   "evidence": {
+    "document_id": "matter-a-response",
+    "version_id": "v1",
+    "page": 1,
+    "offset_start": 308,
+    "offset_end": 361,
+    "quote": "It states that INR 480,000 was paid on\n28 March 2026."
+   }
+  }
+ },
+ "matter-a-response@v2": {
+  "document_id": "matter-a-response",
+  "version_id": "v2",
+  "status": {
+   "value": "fully paid (asserted)",
+   "evidence": {
+    "document_id": "matter-a-response",
+    "version_id": "v2",
+    "page": 1,
+    "offset_start": 257,
+    "offset_end": 307,
+    "quote": "The respondent says payment was completed in full."
+   }
+  },
+  "amount": {
+   "value": "INR 480,000",
+   "evidence": {
+    "document_id": "matter-a-response",
+    "version_id": "v2",
+    "page": 1,
+    "offset_start": 308,
+    "offset_end": 361,
+    "quote": "It states that INR 480,000 was paid on\n30 March 2026."
+   }
+  },
+  "date": {
+   "value": "2026-03-30",
+   "evidence": {
+    "document_id": "matter-a-response",
+    "version_id": "v2",
+    "page": 1,
+    "offset_start": 308,
+    "offset_end": 361,
+    "quote": "It states that INR 480,000 was paid on\n30 March 2026."
+   }
+  }
+ }
+}

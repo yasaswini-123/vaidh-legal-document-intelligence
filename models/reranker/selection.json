@@ -1,0 +1,4 @@
+{
+ "preferred": "A_pointwise",
+ "chosen_by": "validation MRR@5 (AP breaks ties)"
+}

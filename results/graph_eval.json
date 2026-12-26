@@ -1,0 +1,604 @@
+{
+ "averages": {
+  "graph_off": {
+   "recall@5": 0.6667,
+   "mrr@5": 0.5,
+   "doc_recall@5": 1.0,
+   "doc_mrr@5": 0.8333
+  },
+  "graph_on": {
+   "recall@5": 0.6667,
+   "mrr@5": 0.4,
+   "doc_recall@5": 1.0,
+   "doc_mrr@5": 1.0
+  }
+ },
+ "per_question": {
+  "Q01": {
+   "graph_off": {
+    "recall@5": 1.0,
+    "mrr@5": 0.5,
+    "doc_recall@5": 1.0,
+    "doc_mrr@5": 0.5,
+    "top5": [
+     "sc-26aa2adfaf277f30:8026-8799",
+     "sc-796c056cd27c4167:23086-23640",
+     "sc-796c056cd27c4167:26966-27841",
+     "sc-7e4e483983b04ca5:11343-12088",
+     "sc-2438a5933b0f5db1:80618-81559"
+    ],
+    "scores": [
+     0.0308,
+     0.0308,
+     0.0304,
+     0.0304,
+     0.03
+    ]
+   },
+   "graph_on": {
+    "recall@5": 1.0,
+    "mrr@5": 0.2,
+    "doc_recall@5": 1.0,
+    "doc_mrr@5": 1.0,
+    "top5": [
+     "sc-796c056cd27c4167:2437-3382",
+     "sc-2438a5933b0f5db1:48096-48954",
+     "sc-7e4e483983b04ca5:1735-2660",
+     "sc-26aa2adfaf277f30:8026-8799",
+     "sc-796c056cd27c4167:23086-23640"
+    ],
+    "scores": [
+     0.0299,
+     0.027,
+     0.0234,
+     0.0164,
+     0.0161
+    ]
+   }
+  },
+  "Q04": {
+   "graph_off": {
+    "recall@5": 0.0,
+    "mrr@5": 0.0,
+    "doc_recall@5": 1.0,
+    "doc_mrr@5": 1.0,
+    "top5": [
+     "sc-efbf193a24e75f12:14633-14964",
+     "sc-efbf193a24e75f12:12464-13127",
+     "sc-ab2a746e4d3deaf9:45839-46843",
+     "sc-ab2a746e4d3deaf9:44516-45446",
+     "sc-ab2a746e4d3deaf9:48755-49276"
+    ],
+    "scores": [
+     0.0328,
+     0.0323,
+     0.0317,
+     0.0303,
+     0.029
+    ]
+   },
+   "graph_on": {
+    "recall@5": 0.0,
+    "mrr@5": 0.0,
+    "doc_recall@5": 1.0,
+    "doc_mrr@5": 1.0,
+    "top5": [
+     "sc-efbf193a24e75f12:14633-14964",
+     "sc-efbf193a24e75f12:12464-13127",
+     "sc-ab2a746e4d3deaf9:45839-46843",
+     "sc-ab2a746e4d3deaf9:44516-45446",
+     "sc-ab2a746e4d3deaf9:48755-49276"
+    ],
+    "scores": [
+     0.0164,
+     0.0161,
+     0.0159,
+     0.0156,
+     0.0154
+    ]
+   }
+  },
+  "Q09": {
+   "graph_off": {
+    "recall@5": 1.0,
+    "mrr@5": 1.0,
+    "doc_recall@5": 1.0,
+    "doc_mrr@5": 1.0,
+    "top5": [
+     "statute-contract-extract:11661-12510",
+     "statute-contract-extract:1939-2944",
+     "statute-contract-extract:7781-8536",
+     "statute-contract-extract:9304-9489",
+     "statute-contract-extract:14960-15886"
+    ],
+    "scores": [
+     0.0328,
+     0.032,
+     0.0318,
+     0.0315,
+     0.0305
+    ]
+   },
+   "graph_on": {
+    "recall@5": 1.0,
+    "mrr@5": 1.0,
+    "doc_recall@5": 1.0,
+    "doc_mrr@5": 1.0,
+    "top5": [
+     "statute-contract-extract:11661-12510",
+     "statute-contract-extract:1939-2944",
+     "statute-contract-extract:7781-8536",
+     "statute-contract-extract:9304-9489",
+     "statute-contract-extract:14960-15886"
+    ],
+    "scores": [
+     0.0328,
+     0.0161,
+     0.0159,
+     0.0156,
+     0.0154
+    ]
+   }
+  }
+ },
+ "detail": {
+  "Q01": {
+   "paths": [
+    {
+     "passage_id": "sc-796c056cd27c4167:2437-3382",
+     "weight": 2.5,
+     "path": [
+      "section:Indian Contract Act, 1872 s.74",
+      "doc:sc-796c056cd27c4167"
+     ],
+     "links": [
+      {
+       "relation": "mentions_section",
+       "support": {
+        "passage_id": "sc-796c056cd27c4167:2437-3382",
+        "document_id": "sc-796c056cd27c4167",
+        "offset_start": 2763,
+        "offset_end": 3048,
+        "text": " Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' t"
+       }
+      }
+     ]
+    },
+    {
+     "passage_id": "sc-2438a5933b0f5db1:48096-48954",
+     "weight": 2.5,
+     "path": [
+      "section:Indian Contract Act, 1872 s.74",
+      "doc:sc-2438a5933b0f5db1"
+     ],
+     "links": [
+      {
+       "relation": "mentions_section",
+       "support": {
+        "passage_id": "sc-2438a5933b0f5db1:48096-48954",
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 48447,
+        "offset_end": 48737,
+        "text": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitte"
+       }
+      }
+     ]
+    },
+    {
+     "passage_id": "sc-26aa2adfaf277f30:2646-3218",
+     "weight": 2.5,
+     "path": [
+      "section:Indian Contract Act, 1872 s.74",
+      "doc:sc-26aa2adfaf277f30"
+     ],
+     "links": [
+      {
+       "relation": "mentions_section",
+       "support": {
+        "passage_id": "sc-26aa2adfaf277f30:2646-3218",
+        "document_id": "sc-26aa2adfaf277f30",
+        "offset_start": 2979,
+        "offset_end": 3218,
+        "text": "f a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v."
+       }
+      }
+     ]
+    },
+    {
+     "passage_id": "sc-7e4e483983b04ca5:1735-2660",
+     "weight": 2.5,
+     "path": [
+      "section:Indian Contract Act, 1872 s.74",
+      "doc:sc-7e4e483983b04ca5"
+     ],
+     "links": [
+      {
+       "relation": "mentions_section",
+       "support": {
+        "passage_id": "sc-7e4e483983b04ca5:1735-2660",
+        "document_id": "sc-7e4e483983b04ca5",
+        "offset_start": 2032,
+        "offset_end": 2317,
+        "text": "s. Forfeiture of earnest money under a contract for sale of property, if the amount is reasonable, does not fall within s. 74 of the Contract Act. [933-D]. Kunwar Chiranjit Singh v. Har Swarup, A.I.R. 1926 P.C. 1, relied on. (ii) Where under the terms of the contract the party in brea"
+       }
+      }
+     ]
+    }
+   ],
+   "answer_off": {
+    "sufficient": true,
+    "sentences": [
+     {
+      "rank": 1,
+      "passage_id": "sc-26aa2adfaf277f30:8026-8799",
+      "document_id": "sc-26aa2adfaf277f30",
+      "title": "Maula Bux vs Union Of India (Uoi)",
+      "offset_start": 8669,
+      "offset_end": 8799,
+      "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+      "sim": 0.7571718692779541,
+      "score": 0.8328861549922398,
+      "may_limit": true
+     },
+     {
+      "rank": 2,
+      "passage_id": "sc-796c056cd27c4167:23086-23640",
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "offset_start": 23483,
+      "offset_end": 23640,
+      "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by s. 74 reasonable compensation not exceeding the penalty stipulated for.",
+      "sim": 0.6893235445022583,
+      "score": 0.7336092587879726,
+      "may_limit": true
+     },
+     {
+      "rank": 2,
+      "passage_id": "sc-796c056cd27c4167:23086-23640",
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "offset_start": 23086,
+      "offset_end": 23323,
+      "text": "Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach and ii) where the contract contains any other stipulation by way of penalty.",
+      "sim": 0.6146104335784912,
+      "score": 0.6588961478642055,
+      "may_limit": false
+     },
+     {
+      "rank": 3,
+      "passage_id": "sc-796c056cd27c4167:26966-27841",
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "offset_start": 27041,
+      "offset_end": 27261,
+      "text": "The section further provides that a party complaining of a breach is entitled to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or the penalty stipulated for.",
+      "sim": 0.5890399217605591,
+      "score": 0.6233256360462733,
+      "may_limit": true
+     }
+    ],
+    "coverage": 0.57,
+    "best_similarity": 0.76,
+    "message": "Sentences are quoted from the sources. 'May limit' is a keyword flag: read the passage to confirm."
+   },
+   "answer_on": {
+    "sufficient": true,
+    "sentences": [
+     {
+      "rank": 4,
+      "passage_id": "sc-26aa2adfaf277f30:8026-8799",
+      "document_id": "sc-26aa2adfaf277f30",
+      "title": "Maula Bux vs Union Of India (Uoi)",
+      "offset_start": 8669,
+      "offset_end": 8799,
+      "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+      "sim": 0.7571718692779541,
+      "score": 0.8028861549922398,
+      "may_limit": true
+     },
+     {
+      "rank": 5,
+      "passage_id": "sc-796c056cd27c4167:23086-23640",
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "offset_start": 23483,
+      "offset_end": 23640,
+      "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by s. 74 reasonable compensation not exceeding the penalty stipulated for.",
+      "sim": 0.6893235445022583,
+      "score": 0.7036092587879725,
+      "may_limit": true
+     },
+     {
+      "rank": 5,
+      "passage_id": "sc-796c056cd27c4167:23086-23640",
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "offset_start": 23086,
+      "offset_end": 23323,
+      "text": "Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach and ii) where the contract contains any other stipulation by way of penalty.",
+      "sim": 0.6146104335784912,
+      "score": 0.6288961478642054,
+      "may_limit": false
+     },
+     {
+      "rank": 2,
+      "passage_id": "sc-2438a5933b0f5db1:48096-48954",
+      "document_id": "sc-2438a5933b0f5db1",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "offset_start": 48483,
+      "offset_end": 48725,
+      "text": "Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract.",
+      "sim": 0.5765856504440308,
+      "score": 0.620871364729745,
+      "may_limit": false
+     }
+    ],
+    "coverage": 0.57,
+    "best_similarity": 0.76,
+    "message": "Sentences are quoted from the sources. 'May limit' is a keyword flag: read the passage to confirm."
+   }
+  },
+  "Q04": {
+   "paths": [],
+   "answer_off": {
+    "sufficient": true,
+    "sentences": [
+     {
+      "rank": 1,
+      "passage_id": "sc-efbf193a24e75f12:14633-14964",
+      "document_id": "sc-efbf193a24e75f12",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "offset_start": 14633,
+      "offset_end": 14964,
+      "text": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11",
+      "sim": 0.7569460868835449,
+      "score": 0.8046383945758526,
+      "may_limit": true
+     },
+     {
+      "rank": 2,
+      "passage_id": "sc-efbf193a24e75f12:12464-13127",
+      "document_id": "sc-efbf193a24e75f12",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "offset_start": 12883,
+      "offset_end": 13127,
+      "text": "Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.",
+      "sim": 0.66459059715271,
+      "score": 0.7022829048450177,
+      "may_limit": true
+     },
+     {
+      "rank": 3,
+      "passage_id": "sc-ab2a746e4d3deaf9:45839-46843",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "offset_start": 46516,
+      "offset_end": 46843,
+      "text": "The conduct of the parties as evidenced in their letters, as noticed hereinbefore, clearly goes to show that not only the final bill submitted by the respondent was rejected but another final bill was prepared with a printed format that a \"No-Demand Certificate\" has been executed as otherwise the final bill would not be paid.",
+      "sim": 0.6004276275634766,
+      "score": 0.6050430121788611,
+      "may_limit": true
+     },
+     {
+      "rank": 4,
+      "passage_id": "sc-ab2a746e4d3deaf9:44516-45446",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "offset_start": 45255,
+      "offset_end": 45419,
+      "text": "In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim.",
+      "sim": 0.5901215076446533,
+      "score": 0.5962753537984994,
+      "may_limit": false
+     }
+    ],
+    "coverage": 0.62,
+    "best_similarity": 0.76,
+    "message": "Sentences are quoted from the sources. 'May limit' is a keyword flag: read the passage to confirm."
+   },
+   "answer_on": {
+    "sufficient": true,
+    "sentences": [
+     {
+      "rank": 1,
+      "passage_id": "sc-efbf193a24e75f12:14633-14964",
+      "document_id": "sc-efbf193a24e75f12",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "offset_start": 14633,
+      "offset_end": 14964,
+      "text": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11",
+      "sim": 0.7569460868835449,
+      "score": 0.8046383945758526,
+      "may_limit": true
+     },
+     {
+      "rank": 2,
+      "passage_id": "sc-efbf193a24e75f12:12464-13127",
+      "document_id": "sc-efbf193a24e75f12",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "offset_start": 12883,
+      "offset_end": 13127,
+      "text": "Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.",
+      "sim": 0.66459059715271,
+      "score": 0.7022829048450177,
+      "may_limit": true
+     },
+     {
+      "rank": 3,
+      "passage_id": "sc-ab2a746e4d3deaf9:45839-46843",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "offset_start": 46516,
+      "offset_end": 46843,
+      "text": "The conduct of the parties as evidenced in their letters, as noticed hereinbefore, clearly goes to show that not only the final bill submitted by the respondent was rejected but another final bill was prepared with a printed format that a \"No-Demand Certificate\" has been executed as otherwise the final bill would not be paid.",
+      "sim": 0.6004276275634766,
+      "score": 0.6050430121788611,
+      "may_limit": true
+     },
+     {
+      "rank": 4,
+      "passage_id": "sc-ab2a746e4d3deaf9:44516-45446",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "offset_start": 45255,
+      "offset_end": 45419,
+      "text": "In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim.",
+      "sim": 0.5901215076446533,
+      "score": 0.5962753537984994,
+      "may_limit": false
+     }
+    ],
+    "coverage": 0.62,
+    "best_similarity": 0.76,
+    "message": "Sentences are quoted from the sources. 'May limit' is a keyword flag: read the passage to confirm."
+   }
+  },
+  "Q09": {
+   "paths": [
+    {
+     "passage_id": "statute-contract-extract:11661-12510",
+     "weight": 3,
+     "path": [
+      "doc:sc-2438a5933b0f5db1",
+      "section:Indian Contract Act, 1872 s.74",
+      "passage:statute-contract-extract:11661-12510"
+     ],
+     "links": [
+      {
+       "relation": "mentions_section",
+       "support": {
+        "passage_id": "sc-2438a5933b0f5db1:48096-48954",
+        "document_id": "sc-2438a5933b0f5db1",
+        "offset_start": 48447,
+        "offset_end": 48737,
+        "text": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitte"
+       }
+      },
+      {
+       "relation": "text_in_extract",
+       "support": {
+        "passage_id": "statute-contract-extract:11661-12510",
+        "document_id": "statute-contract-extract",
+        "offset_start": 11840,
+        "offset_end": 12125,
+        "text": "econd ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid "
+       }
+      }
+     ]
+    }
+   ],
+   "answer_off": {
+    "sufficient": true,
+    "sentences": [
+     {
+      "rank": 2,
+      "passage_id": "statute-contract-extract:1939-2944",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 1939,
+      "offset_end": 2433,
+      "text": "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+      "sim": 0.623676061630249,
+      "score": 0.6358189187731061,
+      "may_limit": false
+     },
+     {
+      "rank": 2,
+      "passage_id": "statute-contract-extract:1939-2944",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 2435,
+      "offset_end": 2550,
+      "text": "Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+      "sim": 0.4865036606788635,
+      "score": 0.48793223210743497,
+      "may_limit": true
+     },
+     {
+      "rank": 5,
+      "passage_id": "statute-contract-extract:14960-15886",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 15401,
+      "offset_end": 15667,
+      "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract.",
+      "sim": 0.4795686602592468,
+      "score": 0.461711517402104,
+      "may_limit": false
+     },
+     {
+      "rank": 6,
+      "passage_id": "statute-contract-extract:13505-13906",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 13641,
+      "offset_end": 13736,
+      "text": "B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable.",
+      "sim": 0.46443408727645874,
+      "score": 0.4151483729907445,
+      "may_limit": true
+     }
+    ],
+    "coverage": 0.5,
+    "best_similarity": 0.62,
+    "message": "Sentences are quoted from the sources. 'May limit' is a keyword flag: read the passage to confirm."
+   },
+   "answer_on": {
+    "sufficient": true,
+    "sentences": [
+     {
+      "rank": 2,
+      "passage_id": "statute-contract-extract:1939-2944",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 1939,
+      "offset_end": 2433,
+      "text": "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+      "sim": 0.623676061630249,
+      "score": 0.6358189187731061,
+      "may_limit": false
+     },
+     {
+      "rank": 2,
+      "passage_id": "statute-contract-extract:1939-2944",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 2435,
+      "offset_end": 2550,
+      "text": "Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+      "sim": 0.4865036606788635,
+      "score": 0.48793223210743497,
+      "may_limit": true
+     },
+     {
+      "rank": 5,
+      "passage_id": "statute-contract-extract:14960-15886",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 15401,
+      "offset_end": 15667,
+      "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract.",
+      "sim": 0.4795686602592468,
+      "score": 0.461711517402104,
+      "may_limit": false
+     },
+     {
+      "rank": 6,
+      "passage_id": "statute-contract-extract:13505-13906",
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "offset_start": 13641,
+      "offset_end": 13736,
+      "text": "B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable.",
+      "sim": 0.46443408727645874,
+      "score": 0.4151483729907445,
+      "may_limit": true
+     }
+    ],
+    "coverage": 0.5,
+    "best_similarity": 0.62,
+    "message": "Sentences are quoted from the sources. 'May limit' is a keyword flag: read the passage to confirm."
+   }
+  }
+ }
+}

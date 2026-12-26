@@ -1,0 +1,547 @@
+{
+ "records": [
+  "sc-796c056cd27c4167",
+  "sc-efbf193a24e75f12",
+  "statute-contract-extract",
+  "sc-26aa2adfaf277f30",
+  "sc-7e4e483983b04ca5",
+  "sc-2438a5933b0f5db1",
+  "sc-ab2a746e4d3deaf9",
+  "sc-d49d61fc4803b680",
+  "sc-4c4284c9c3e39208",
+  "sc-a2ed0c333c005b26",
+  "sc-74f1b1c23655d62b",
+  "sc-aae3de9dab655842"
+ ],
+ "edges": [
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "section:Arbitration and Conciliation Act, 1996 s.34",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:192-1032",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 415,
+    "offset_end": 705,
+    "text": "y - the ambit and scope of Court's jurisdiction in case where award passed by the Arbitral Tribunal is challenged under Section 34 of the Arbitration and Conciliation Act, 1996 (hereinafter referred to as \"the Act\") as the decision in this appeal would depend upon the said finding. In othe"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "section:Arbitration Act, 1940 s.23",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:40021-40938",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 40188,
+    "offset_end": 40479,
+    "text": "e respondent has no bearing in interpreting Section 34. It is true that under the Act, there is no provision similar to Sections 23 and 28 of the Arbitration Act, 1940, which specifically provided that the arbitrator shall pass award within reasonable time as fixed by the Court. It is also "
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "section:Indian Contract Act, 1872 s.74",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:48096-48954",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 48447,
+    "offset_end": 48737,
+    "text": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitte"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "section:Indian Contract Act, 1872 s.73",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:55797-56739",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 56211,
+    "offset_end": 56502,
+    "text": "eable to pay liquidated damages. On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chan"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "doc:sc-796c056cd27c4167",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:55797-56739",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 56372,
+    "offset_end": 56679,
+    "text": " Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] a"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "doc:sc-26aa2adfaf277f30",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:55797-56739",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 56430,
+    "offset_end": 56735,
+    "text": "pinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 2"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "doc:sc-7e4e483983b04ca5",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:55797-56739",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 56430,
+    "offset_end": 56735,
+    "text": "pinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v. Raman Iron Foundry] [(1974) 2 SCC 2"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "section:Indian Contract Act, 1872 s.70",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:63019-63830",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 63537,
+    "offset_end": 63827,
+    "text": ". It was held by this Court that forfeiture of earnest money under a contract for sale of property does not fall within Section 70 of the Contract Act, if the amount is reasonable, because the forfeiture of a reasonable sum paid as earnest money does not amount to the imposition of a penal"
+   }
+  },
+  {
+   "source": "doc:sc-2438a5933b0f5db1",
+   "target": "section:Indian Contract Act, 1872 s.56",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-2438a5933b0f5db1:70938-71881",
+    "document_id": "sc-2438a5933b0f5db1",
+    "offset_start": 70938,
+    "offset_end": 71146,
+    "text": " The Court, in that case, considering Section 56 of the Indian Contract Act held that the Indian Contract Act does not enable a party to a contract to ignore the express provisions thereof and to claim paymen"
+   }
+  },
+  {
+   "source": "doc:sc-26aa2adfaf277f30",
+   "target": "section:Indian Contract Act, 1872 s.74",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-26aa2adfaf277f30:2646-3218",
+    "document_id": "sc-26aa2adfaf277f30",
+    "offset_start": 2979,
+    "offset_end": 3218,
+    "text": "f a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v."
+   }
+  },
+  {
+   "source": "doc:sc-4c4284c9c3e39208",
+   "target": "section:Arbitration Act, 1940 s.20",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-4c4284c9c3e39208:771-1633",
+    "document_id": "sc-4c4284c9c3e39208",
+    "offset_start": 1215,
+    "offset_end": 1505,
+    "text": "er the dispute to arbitration. On respondent's failure to do so, the appellant filed an application in the Court, under section 20 of the Arbitration Act, 1940 seeking a direction for filing the arbitration agreement in the court and referring the dispute to arbitration. A Single Judge of "
+   }
+  },
+  {
+   "source": "doc:sc-796c056cd27c4167",
+   "target": "section:Indian Contract Act, 1872 s.74",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-796c056cd27c4167:2437-3382",
+    "document_id": "sc-796c056cd27c4167",
+    "offset_start": 2763,
+    "offset_end": 3048,
+    "text": " Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' t"
+   }
+  },
+  {
+   "source": "doc:sc-7e4e483983b04ca5",
+   "target": "section:Indian Contract Act, 1872 s.74",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-7e4e483983b04ca5:1735-2660",
+    "document_id": "sc-7e4e483983b04ca5",
+    "offset_start": 2032,
+    "offset_end": 2317,
+    "text": "s. Forfeiture of earnest money under a contract for sale of property, if the amount is reasonable, does not fall within s. 74 of the Contract Act. [933-D]. Kunwar Chiranjit Singh v. Har Swarup, A.I.R. 1926 P.C. 1, relied on. (ii) Where under the terms of the contract the party in brea"
+   }
+  },
+  {
+   "source": "doc:sc-7e4e483983b04ca5",
+   "target": "doc:sc-796c056cd27c4167",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-7e4e483983b04ca5:1735-2660",
+    "document_id": "sc-7e4e483983b04ca5",
+    "offset_start": 2427,
+    "offset_end": 2660,
+    "text": "mplaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "section:Indian Contract Act, 1872 s.20",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:14993-15858",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 15230,
+    "offset_end": 15520,
+    "text": "7. He argued further that since the letter of 1.12.1987 had been issued under a mistake of fact, it would be void under Section 20 of the Contract Act and the said letter should, therefore, be ignored. If it is ignored, then the termination of the contract and the forfeiture of earnest mon"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "section:Indian Contract Act, 1872 s.63",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:22202-23097",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 22441,
+    "offset_end": 22726,
+    "text": "to give notice of rescission cannot be an extension of the time for the performance of a contract within the meaning of s. 63 of the Contract Act.\" (at 226 & 227) Chagla, J. in a separate judgment held:- \"Under s. 55 of the Indian Contract Act, the promisee is given the option to avoi"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "section:Indian Contract Act, 1872 s.55",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:22202-23097",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 22532,
+    "offset_end": 22817,
+    "text": "ntract within the meaning of s. 63 of the Contract Act.\" (at 226 & 227) Chagla, J. in a separate judgment held:- \"Under s. 55 of the Indian Contract Act, the promisee is given the option to avoid the contract where the promisor fails to perform the contract at the time fixed in the co"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "section:Indian Contract Act, 1872 s.74",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:33049-33406",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 33049,
+    "offset_end": 33267,
+    "text": "30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price whi"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "doc:sc-796c056cd27c4167",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:36463-37092",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 36463,
+    "offset_end": 36657,
+    "text": "34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to eliminate the somewhat elaborate refinements made under the English common law in di"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "doc:sc-26aa2adfaf277f30",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:40380-41348",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 40380,
+    "offset_end": 40583,
+    "text": "35. Similarly, in Maula Bux v. Union of India (UOI), 1970 (1) SCR 928, it was held: \"Forfeiture of earnest money under a contract for sale of propertymovable or immovable-if the amount is reasonable, doe"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "doc:sc-7e4e483983b04ca5",
+   "relation": "cites",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:40380-41348",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 40380,
+    "offset_end": 40583,
+    "text": "35. Similarly, in Maula Bux v. Union of India (UOI), 1970 (1) SCR 928, it was held: \"Forfeiture of earnest money under a contract for sale of propertymovable or immovable-if the amount is reasonable, doe"
+   }
+  },
+  {
+   "source": "doc:sc-a2ed0c333c005b26",
+   "target": "section:Indian Contract Act, 1872 s.73",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-a2ed0c333c005b26:46638-47419",
+    "document_id": "sc-a2ed0c333c005b26",
+    "offset_start": 46707,
+    "offset_end": 46998,
+    "text": "was held: \"64. It is apparent from the aforesaid reasoning recorded by the Arbitral Tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand case [AIR 1963 SC 140:\n\n(1964) 1 SCR 515 at p. 526] wherein it is specifically held "
+   }
+  },
+  {
+   "source": "doc:sc-ab2a746e4d3deaf9",
+   "target": "section:Arbitration Act, 1940 s.8",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-ab2a746e4d3deaf9:20761-21546",
+    "document_id": "sc-ab2a746e4d3deaf9",
+    "offset_start": 20894,
+    "offset_end": 21184,
+    "text": " the view that sub-sections (4), (5) and (6) of section 11 of the new Act, combined the power vested in the court under sections 8 and 20 of the old Act (Arbitration Act, 1940). This Court held: \"It is necessary to define what exactly the Chief Justice, approached with an application under"
+   }
+  },
+  {
+   "source": "doc:sc-ab2a746e4d3deaf9",
+   "target": "section:Arbitration Act, 1940 s.20",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-ab2a746e4d3deaf9:36834-37825",
+    "document_id": "sc-ab2a746e4d3deaf9",
+    "offset_start": 36887,
+    "offset_end": 37177,
+    "text": "rd to labour escalation charges. As the employer did not agree for escalation, the contractor made an application under section 20 of the Arbitration Act, 1940 for filing the agreement and for reference of the dispute to arbitration. Pending the said application, the contractor made a repr"
+   }
+  },
+  {
+   "source": "doc:sc-d49d61fc4803b680",
+   "target": "section:Arbitration Act, 1940 s.20",
+   "relation": "mentions_section",
+   "support": {
+    "passage_id": "sc-d49d61fc4803b680:8428-9131",
+    "document_id": "sc-d49d61fc4803b680",
+    "offset_start": 8872,
+    "offset_end": 9131,
+    "text": "o an end. In all other respects the reply notice earlier sent stands.\" The respondent herein filed an application under Section 20 of the Arbitration Act, 1940 before the Hon'ble Subordinate Judge's Court Mavelikkara and in terms of a judgment and order dated"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.72",
+   "target": "passage:statute-contract-extract:1260-1939",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:1260-1939",
+    "document_id": "statute-contract-extract",
+    "offset_start": 1260,
+    "offset_end": 1425,
+    "text": "72. Liability of person to whom money is paid, or thing delivered, by mistake or under \ncoercion.—A person to whom money has been paid, or anything delivered, by mis"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.1",
+   "target": "passage:statute-contract-extract:2946-3406",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:2946-3406",
+    "document_id": "statute-contract-extract",
+    "offset_start": 3039,
+    "offset_end": 3386,
+    "text": "ich \nexisted of remedying the inconvenience caused by the non-performance of the contract must be taken into \naccount. \n \n \n                                                          \n1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882  \n(15 of 1882), s. 32. \n2. See ss. 151 and 15"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.2",
+   "target": "passage:statute-contract-extract:2946-3406",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:2946-3406",
+    "document_id": "statute-contract-extract",
+    "offset_start": 3245,
+    "offset_end": 3406,
+    "text": "s under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882  \n(15 of 1882), s. 32. \n2. See ss. 151 and 152, infra. \nIndiaCode"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.74",
+   "target": "passage:statute-contract-extract:11661-12510",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:11661-12510",
+    "document_id": "statute-contract-extract",
+    "offset_start": 11840,
+    "offset_end": 12125,
+    "text": "econd ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.1",
+   "target": "passage:statute-contract-extract:13908-14162",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:13908-14162",
+    "document_id": "statute-contract-extract",
+    "offset_start": 13908,
+    "offset_end": 14131,
+    "text": "                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincia"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.2",
+   "target": "passage:statute-contract-extract:13908-14162",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:13908-14162",
+    "document_id": "statute-contract-extract",
+    "offset_start": 13915,
+    "offset_end": 14162,
+    "text": "                                                   \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincial Government”. \nIndiaCode\n\n\n32 "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.3",
+   "target": "passage:statute-contract-extract:13908-14162",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:13908-14162",
+    "document_id": "statute-contract-extract",
+    "offset_start": 13970,
+    "offset_end": 14162,
+    "text": "Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincial Government”. \nIndiaCode\n\n\n32 "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.80",
+   "target": "passage:statute-contract-extract:16443-16789",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16443-16789",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16443,
+    "offset_end": 16608,
+    "text": "80. [Completion of sale of goods which the seller is to put into state in which buyer is to take them.] \nRep. by s. 65,ibid. \n81. [Completion of sale of goods, when "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.81",
+   "target": "passage:statute-contract-extract:16443-16789",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16443-16789",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16449,
+    "offset_end": 16734,
+    "text": "ompletion of sale of goods which the seller is to put into state in which buyer is to take them.] \nRep. by s. 65,ibid. \n81. [Completion of sale of goods, when seller has to do anything thereto in order to as certain \nprice.] Rep. by s. 65,ibid. \n82. [Completion of sale, when goods are"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.82",
+   "target": "passage:statute-contract-extract:16443-16789",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16443-16789",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16575,
+    "offset_end": 16789,
+    "text": "ompletion of sale of goods, when seller has to do anything thereto in order to as certain \nprice.] Rep. by s. 65,ibid. \n82. [Completion of sale, when goods are uncertained at date of contract.] Rep. by s. 65,ibid. "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.83",
+   "target": "passage:statute-contract-extract:16790-17233",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16790-17233",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16790,
+    "offset_end": 16955,
+    "text": "83. [Ascertainment of goods by subsequent appropriation.] Rep. by s. 65,ibid. \n84. [Ascertainment of goods by seller’s selection.] Rep. by s. 65,ibid. \n85. [Transfer"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.84",
+   "target": "passage:statute-contract-extract:16790-17233",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16790-17233",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16790,
+    "offset_end": 17034,
+    "text": "83. [Ascertainment of goods by subsequent appropriation.] Rep. by s. 65,ibid. \n84. [Ascertainment of goods by seller’s selection.] Rep. by s. 65,ibid. \n85. [Transfer of ownership of moveable property, when sold together with immoveable.] Rep. b"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.85",
+   "target": "passage:statute-contract-extract:16790-17233",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16790-17233",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16822,
+    "offset_end": 17107,
+    "text": "ubsequent appropriation.] Rep. by s. 65,ibid. \n84. [Ascertainment of goods by seller’s selection.] Rep. by s. 65,ibid. \n85. [Transfer of ownership of moveable property, when sold together with immoveable.] Rep. by     \ns. 65, ibid. \n86. [Buyer to bear loss after good have become his p"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.86",
+   "target": "passage:statute-contract-extract:16790-17233",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16790-17233",
+    "document_id": "statute-contract-extract",
+    "offset_start": 16935,
+    "offset_end": 17220,
+    "text": "ibid. \n85. [Transfer of ownership of moveable property, when sold together with immoveable.] Rep. by     \ns. 65, ibid. \n86. [Buyer to bear loss after good have become his property.] Rep. by s. 65,ibid. \n87. [Transfer of ownership of goods agreed to be sold while non existent.] Rep. by"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.87",
+   "target": "passage:statute-contract-extract:16790-17233",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:16790-17233",
+    "document_id": "statute-contract-extract",
+    "offset_start": 17018,
+    "offset_end": 17233,
+    "text": "oveable.] Rep. by     \ns. 65, ibid. \n86. [Buyer to bear loss after good have become his property.] Rep. by s. 65,ibid. \n87. [Transfer of ownership of goods agreed to be sold while non existent.] Rep. by s. 65,ibid. "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.88",
+   "target": "passage:statute-contract-extract:17234-17617",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:17234-17617",
+    "document_id": "statute-contract-extract",
+    "offset_start": 17234,
+    "offset_end": 17399,
+    "text": "88. [Contract to sell and deliver, at a future day, goods not in seller’s possession at date of \ncontract.] Rep. by s. 65,ibid. \n89. [Determination of price not fixe"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.89",
+   "target": "passage:statute-contract-extract:17234-17617",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:17234-17617",
+    "document_id": "statute-contract-extract",
+    "offset_start": 17243,
+    "offset_end": 17528,
+    "text": "ract to sell and deliver, at a future day, goods not in seller’s possession at date of \ncontract.] Rep. by s. 65,ibid. \n89. [Determination of price not fixed by contract.] Rep. by s. 65,ibid. \n[DELIVERY.]Rep. by s. 65, ibid. \n90. [Delivery how made.] Rep. by s. 65,ibid. \n             "
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.90",
+   "target": "passage:statute-contract-extract:17234-17617",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:17234-17617",
+    "document_id": "statute-contract-extract",
+    "offset_start": 17349,
+    "offset_end": 17617,
+    "text": " s. 65,ibid. \n89. [Determination of price not fixed by contract.] Rep. by s. 65,ibid. \n[DELIVERY.]Rep. by s. 65, ibid. \n90. [Delivery how made.] Rep. by s. 65,ibid. \n                                                          \n1. Added by Act 6 of 1899, s. 4. \nIndiaCode"
+   }
+  },
+  {
+   "source": "section:Indian Contract Act, 1872 s.1",
+   "target": "passage:statute-contract-extract:17234-17617",
+   "relation": "text_in_extract",
+   "support": {
+    "passage_id": "statute-contract-extract:17234-17617",
+    "document_id": "statute-contract-extract",
+    "offset_start": 17395,
+    "offset_end": 17617,
+    "text": "fixed by contract.] Rep. by s. 65,ibid. \n[DELIVERY.]Rep. by s. 65, ibid. \n90. [Delivery how made.] Rep. by s. 65,ibid. \n                                                          \n1. Added by Act 6 of 1899, s. 4. \nIndiaCode"
+   }
+  }
+ ],
+ "ambiguous_section_mentions_not_linked": 353
+}

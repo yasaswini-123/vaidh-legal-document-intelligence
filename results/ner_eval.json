@@ -1,0 +1,40 @@
+{
+ "documents": 3,
+ "expected": 29,
+ "precision": 1.0,
+ "recall": 0.8966,
+ "f1": 0.9455,
+ "matching": "unique (label, text) per document",
+ "errors": [
+  {
+   "document": "matter-a-petition",
+   "missed": [
+    [
+     "REFERENCE_ID",
+     "A-CEDAR-741"
+    ]
+   ],
+   "extra": []
+  },
+  {
+   "document": "matter-a-response",
+   "missed": [
+    [
+     "REFERENCE_ID",
+     "A-CEDAR-741"
+    ]
+   ],
+   "extra": []
+  },
+  {
+   "document": "matter-b-private_note",
+   "missed": [
+    [
+     "REFERENCE_ID",
+     "B-LOTUS-963"
+    ]
+   ],
+   "extra": []
+  }
+ ]
+}
